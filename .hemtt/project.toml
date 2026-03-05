@@ -1,0 +1,15 @@
+name = "MRP Radio"
+prefix = "mrp_radio"
+author = "MRP"
+mainprefix = "z"
+
+[files]
+include = [
+    "mrp_radio.dll",
+    "mrp_radio_x64.dll"
+]
+
+[hemtt.launch]
+workshop = [
+    "450814997", # CBA
+]

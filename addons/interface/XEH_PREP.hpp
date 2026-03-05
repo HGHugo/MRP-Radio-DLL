@@ -1,0 +1,13 @@
+PREP(canOpen);
+PREP(handleListSelect);
+PREP(handlePower);
+PREP(handleSearchButton);
+PREP(handleSearchClick);
+PREP(handleSearchKeyUp);
+PREP(handleVolume);
+PREP(handleVolumeButtonDown);
+PREP(handleVolumeButtonUp);
+PREP(handleVolumeMouse);
+PREP(open);
+PREP(updateInfo);
+PREP(updateList);

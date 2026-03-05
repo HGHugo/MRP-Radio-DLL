@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="MRP_Radio">
+    <Package name="Main">
+        <Key ID="STR_MRP_Radio_Main_Author">
+            <English>MRP</English>
+        </Key>
+        <Key ID="STR_MRP_Radio_Main_URL">
+            <English></English>
+        </Key>
+    </Package>
+</Project>
